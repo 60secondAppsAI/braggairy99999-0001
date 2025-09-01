@@ -1,0 +1,9 @@
+package com.braggairy99999.dto;
+
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter @Setter
+public class ComplaintConvertCriteriaDTO {
+
+}

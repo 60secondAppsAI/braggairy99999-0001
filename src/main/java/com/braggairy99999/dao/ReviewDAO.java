@@ -1,0 +1,24 @@
+package com.braggairy99999.dao;
+
+import java.util.List;
+
+import com.braggairy99999.dao.GenericDAO;
+import com.braggairy99999.domain.Review;
+
+
+
+
+
+public interface ReviewDAO extends GenericDAO<Review, Integer> {
+  
+	List<Review> findAll();
+	
+
+
+
+
+
+
+}
+
+

@@ -1,0 +1,12 @@
+[Unit]
+Description=braggairy99999
+After=syslog.target
+
+[Service]
+User=root
+Restart=always
+RestartSec=30s
+ExecStart=/usr/bin/java -jar /var/braggairy99999/braggairy99999-0.0.1-SNAPSHOT.jar SuccessExitStatus=143
+
+[Install]
+WantedBy=multi-user.target
